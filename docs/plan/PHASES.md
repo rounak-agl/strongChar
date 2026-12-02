@@ -102,8 +102,8 @@ Attend the 27 Nov submission clinic with a working draft; confirm every feature 
 
 ## Phase 5. Side entry (28–29 Nov, 1.5 days)
 
-- [ ] P5.1 Scaffold with `create-qorechain-dapp`, QoreX; exposure checks; hybrid-signed fix actions.
-- [ ] P5.2 Deploy, README with credits, AI note, video (≤3 min), cover, platform project in Quantum Pass, GitHub App installed.
+- [x] P5.1 (22 Nov, github.com/rounak-agl/strongChar-qday) Scaffold with `create-qorechain-dapp`, QoreX; exposure checks; hybrid-signed fix actions.
+- [x] P5.2 (22 Nov: submitted at build.qorechain.io/p/q-day-checkup; film link swap left to Rounak) Deploy, README with credits, AI note, video (≤3 min), cover, platform project in Quantum Pass, GitHub App installed.
 
 Exit check: project page complete, hybrid tx visible on the listed address.
 
@@ -123,7 +123,7 @@ Cut line (cut item 5): if the main entry isn't through Phase 4 exit by 28 Nov ev
   - 1:50–2:30 competition: a cheating script rejected in the sandbox, PQ-signed scores, labels revealed and checked.
   - 2:30–3:00 owner opens the model locally; Verified features list; what comes next.
 - [ ] P6.7 Platform page: description, how it's made, 5 addresses, kits and features, video, demo link; "Check again" until all Verified.
-- [ ] P6.8 Re-read /rules and /prizes for changes.
+- [x] P6.8 (20, 22 Nov and 2 Dec: rules and prizes unchanged) Re-read /rules and /prizes for changes.
 
 Exit check (1 Dec 23:59): every item in PRD section 6 ticked.
 
